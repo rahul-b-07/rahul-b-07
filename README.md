@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+<img src="./developer.gif" width="80%" alt="developer">
 <!--
 **rahul-b-07/rahul-b-07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
